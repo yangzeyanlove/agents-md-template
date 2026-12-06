@@ -2,8 +2,9 @@
 
 一个最小、可直接复制的 `AGENTS.md` 模板，适用于 Claude Code、Codex、OpenCode、CodeBuddy 等 AI 编程智能体。
 
-配套文章（用法、常见误区、维护节奏）：
-**https://www.duskjoy.com/2026/11/ai-agent-project-memory-init/**
+配套文章（完整用法、常见误区、维护节奏）：[一次 init，多处复用：AI 编程智能体的项目记忆](https://www.duskjoy.com/2026/11/ai-agent-project-memory-init/)
+
+A minimal, copy-paste `AGENTS.md` template for AI coding agents. Works with Claude Code, Codex, OpenCode, CodeBuddy and any agent that reads project-level instruction files. See [the article](https://www.duskjoy.com/2026/11/ai-agent-project-memory-init/) for the reasoning behind each section.
 
 ## 为什么需要
 
